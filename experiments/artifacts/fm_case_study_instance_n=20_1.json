@@ -1,0 +1,49 @@
+{
+  "instance": "dataset/SALBP_benchmark/small data set_n=20/instance_n=20_1.alb",
+  "checkpoint": "checkpoints/flow_matching-epoch=8202-val_loss=0.0733.ckpt",
+  "cycle_time": 1000,
+  "num_tasks": 20,
+  "optimal_stations": 3,
+  "fm_stations": 3,
+  "quality_gap": 0,
+  "is_optimal": true,
+  "station_loads": {
+    "1": 896,
+    "2": 991,
+    "3": 995
+  },
+  "sampling_stats": {
+    "total_samples": 2,
+    "valid_samples": 1,
+    "success_rate": 0.5
+  },
+  "figure_path": "experiments/artifacts/fm_case_study_instance_n=20_1.png",
+  "baseline_solution": {
+    "1": [
+      1,
+      4,
+      6,
+      8
+    ],
+    "2": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "3": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ]
+  }
+}

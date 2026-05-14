@@ -1,0 +1,35 @@
+{
+  "subset_10": {
+    "centroid_shift": 0.5130545693196992,
+    "cov_gap": 1.1755751056300856,
+    "mean_nearest_real_dist": 2.729533360040497,
+    "wasserstein_distance_mean": 0.04700000000000002,
+    "wasserstein_distance_std": 0.0414547946563483,
+    "sliced_wasserstein_distance": 0.026205726389365813,
+    "kl_divergence": 0.14187884408053306,
+    "js_divergence": 0.10897470652914454,
+    "mmd": 0.017249491160795487
+  },
+  "subset_50": {
+    "centroid_shift": 0.46376180430657066,
+    "cov_gap": 1.0387737813888875,
+    "mean_nearest_real_dist": 2.5092191853349224,
+    "wasserstein_distance_mean": 0.029500000000000016,
+    "wasserstein_distance_std": 0.028080242164197956,
+    "sliced_wasserstein_distance": 0.023346775483637606,
+    "kl_divergence": 0.143549824384572,
+    "js_divergence": 0.03062057197609784,
+    "mmd": 0.01489994340073507
+  },
+  "subset_100": {
+    "centroid_shift": 0.4318564433856396,
+    "cov_gap": 1.0334555787765853,
+    "mean_nearest_real_dist": 2.5208909345431163,
+    "wasserstein_distance_mean": 0.056499999999999995,
+    "wasserstein_distance_std": 0.04302905994790037,
+    "sliced_wasserstein_distance": 0.023235176907999953,
+    "kl_divergence": 0.07941307405912852,
+    "js_divergence": 0.06740798502800124,
+    "mmd": 0.014715730335076034
+  }
+}

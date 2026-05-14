@@ -1,0 +1,45 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE/editor local files
+.vscode/
+.idea/
+
+# Training checkpoints and model weights
+checkpoints/
+scalability_ckpt/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+
+# Training logs and experiment runtime outputs
+lightning_logs/
+wandb/
+runs/
+logs/
+*.log
+events.out.tfevents.*
+
+# Generated caches/artifacts
+dataset/solutions/
+experiments/artifacts/model_cache/
+*.tmp
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,82 @@
+<number of tasks>
+28
+
+<number of stations>
+2
+
+<number of human resources>
+2
+
+<number of robot resources>
+2
+
+
+<task times>
+1 8.0 nan nan
+2 12.0 nan nan
+3 8.0 nan nan
+4 12.0 nan nan
+5 12.0 nan 6.0
+6 nan 12.0 5.0
+7 12.0 nan 8.0
+8 nan 12.0 7.0
+9 2.2 15.2 nan
+10 2.2 15.2 nan
+11 2.2 15.2 nan
+12 2.2 15.2 nan
+13 2.2 15.2 nan
+14 2.2 15.2 nan
+15 7.0 15.0 nan
+16 7.0 15.0 nan
+17 7.0 15.0 nan
+18 7.0 15.0 nan
+19 7.0 15.0 nan
+20 7.0 15.0 nan
+21 4.0 nan nan
+22 4.0 nan nan
+23 7.0 nan nan
+24 4.0 nan nan
+25 4.0 nan nan
+26 7.0 nan nan
+27 4.2 nan nan
+28 4.2 nan nan
+
+<precedence relations>
+2 1
+4 3
+5 2
+6 2
+7 4
+8 4
+15 5
+15 6
+15 9
+16 5
+16 6
+16 10
+17 5
+17 6
+17 11
+18 7
+18 8
+18 12
+19 7
+19 8
+19 13
+20 7
+20 8
+20 14
+21 2
+22 21
+23 15
+23 16
+23 17
+23 22
+24 4
+25 24
+26 18
+26 19
+26 20
+26 25
+27 23
+28 26

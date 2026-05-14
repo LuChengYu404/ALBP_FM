@@ -1,0 +1,6 @@
+solutions_file: dataset/solutions/very_large/instance_n=1000_1.npz
+num_tasks: 1000
+num_stations: 135
+hidden_dim: 512
+model_prefix: fm_n1000
+

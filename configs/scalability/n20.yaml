@@ -1,0 +1,6 @@
+solutions_file: dataset/solutions/small/instance_n=20_1.npz
+num_tasks: 20
+num_stations: 10
+hidden_dim: 256
+model_prefix: fm_n20
+
